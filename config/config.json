@@ -1,0 +1,13 @@
+{
+  "paths": {
+    "raw_url_data": "data/urls.csv",
+    "raw_email_data": "data/emails.csv",
+    "url_results": "results/url_results.csv",
+    "email_results": "results/email_results.csv",
+    "log_file": "results/system.log"
+  },
+  "thresholds": {
+    "url_phishing_score": 4,
+    "email_phishing_score": 5
+  }
+}
